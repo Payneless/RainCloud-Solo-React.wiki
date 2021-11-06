@@ -1,6 +1,6 @@
-<img src=https://imgur.com/a/0gq9Pnv></img>
 
 
+![Rain Cloud Schema](https://ibb.co/C5fBkZ5)
 
 
 Users
