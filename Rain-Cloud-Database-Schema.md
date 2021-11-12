@@ -58,3 +58,13 @@ _Click on picture to go to dbdiagram page_
 
 * `userId` references `users` table
 * `soundsId` references `sounds` table
+
+# `stored` 
+| column name | data type | details |
+|-|-|-| 
+|id| integer| primary key, not null |
+|soundId | integer | not null, foreign key |
+|playlistId | integer | not null, foreign key|
+
+*`soundId` references `sounds` table
+*`playlistId` references `playlists` table
